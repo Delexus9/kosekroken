@@ -1,2 +1,2 @@
 # kosekroken
-Mainly to test stuff
+Wiki for Kosekroken Minecraft
